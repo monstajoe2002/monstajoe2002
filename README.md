@@ -12,7 +12,7 @@ js,ts,react,nextjs,vue,tailwind,html,css,sass,py,java,rust
 
 ## Top Projects
 
-- [**amrelshehaby**](https://github.com/monstajoe2002/nextvideo) - A YouTube clone built using Next.js, Cloudinary, Convex, and shadcn - ⭐ 2 stars
+- [**amrelshehaby**](https://github.com/monstajoe2002/amrelshehaby) - A YouTube clone built using Next.js, Cloudinary, Convex, and shadcn - ⭐ 2 stars
 - [**saqaya-ecommerce**](https://github.com/monstajoe2002/saqaya-ecommerce) - An eCommerce platform with modern features - ⭐ 0 stars
 - [**bosta-shipment**](https://github.com/monstajoe2002/bosta-shipment) - A shipping management system - ⭐ 0 stars
 - [**privacypack**](https://github.com/monstajoe2002/privacypack) - A collection of privacy-focused applications - ⭐ 0 stars
