@@ -11,12 +11,10 @@ Based in **Cairo, Egypt**, I am an enthusiastic developer with a knack for tackl
 js,ts,react,nextjs,vue,tailwind,html,css,sass,py,java,rust
 
 ## Top Projects
-
+- [**Caramella Corner**](https://github.com/monstajoe2002/caramella-corner) - An actual e-commerce site built with Tanstack Start, React and Neon Postgres
 - [**amrelshehaby**](https://github.com/monstajoe2002/amrelshehaby) - A YouTube clone built using Next.js, Cloudinary, Convex, and shadcn - ⭐ 2 stars
 - [**saqaya-ecommerce**](https://github.com/monstajoe2002/saqaya-ecommerce) - An eCommerce platform with modern features - ⭐ 0 stars
 - [**bosta-shipment**](https://github.com/monstajoe2002/bosta-shipment) - A shipping management system - ⭐ 0 stars
-- [**privacypack**](https://github.com/monstajoe2002/privacypack) - A collection of privacy-focused applications - ⭐ 0 stars
-- [**shadcn-blog**](https://github.com/monstajoe2002/shadcn-blog) - A simple blog site built using Next.js 13 and shadcn/ui - ⭐ 1 star
 
 ## GitHub Stats
 
